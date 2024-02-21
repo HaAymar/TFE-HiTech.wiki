@@ -1,1 +1,2 @@
-![defg drawio](https://github.com/HaAymar/TFE-HiTech/assets/71372488/49c84dc0-3020-4397-acfd-6104c57969f5)
+ 
+![DB_HiTech-Solutions drawio](https://github.com/HaAymar/TFE-HiTech/assets/71372488/0db0b379-5971-4844-8478-13eafa93dce3)
