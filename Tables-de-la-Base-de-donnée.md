@@ -1,2 +1,3 @@
  
-![DB_HiTech-Solutions drawio](https://github.com/HaAymar/TFE-HiTech/assets/71372488/0db0b379-5971-4844-8478-13eafa93dce3)
+ 
+![tableHitech](https://github.com/HaAymar/TFE-HiTech/assets/71372488/2770ca59-f0d9-4dbd-bc5b-8a9a85e9d744)
