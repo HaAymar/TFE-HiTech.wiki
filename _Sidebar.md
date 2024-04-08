@@ -1,14 +1,13 @@
-# Table des matières
+# Documentation sur l'utilisation de l'App Web HiTech_Solutions
 
-1. [Accueil](https://github.com/CardinPatson/Car_Location/wiki)
-   - [Infos du groupe](https://github.com/CardinPatson/Car_Location/wiki)
-   - [Organisation du groupe](https://github.com/CardinPatson/Car_Location/wiki#organisation-du-groupe)
-   - [Outils utilisés](https://github.com/CardinPatson/Car_Location/wiki#outils-utilisés)
-2. [Analyse des besoins](https://github.com/CardinPatson/Car_Location/wiki/Analyse-des-besoins)
-   - [Description](https://github.com/CardinPatson/Car_Location/wiki/Analyse-des-besoins#description-générale-du-projet)
-   - [Contacts client](https://github.com/CardinPatson/Car_Location/wiki/Analyse-des-besoins#contacts-avec-le-client)
-   - [Backlog](https://github.com/CardinPatson/Car_Location/wiki/Backlog)
-   - [Conception UI](https://github.com/CardinPatson/Car_Location/wiki/Analyse-des-besoins#conception-de-lui)
+1. [Contexte](https://github.com/CardinPatson/Car_Location/wiki)
+   - [Description]()
+   - [Objectif du projet]() 
+2. [Les Roles existant] ()
+   - [Administration]()
+   - [Professeur]()
+   - [Etudiant]()
+   - [Visiteur]()
 3. [Analyse technique](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique)
    - [Backend](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique) 
    - [Frontend](https://github.com/CardinPatson/Car_Location/wiki/Analyse-technique-frontend)
