@@ -1,4 +1,4 @@
-# Documentation sur l'utilisation de l'App Web HiTech_Solutions
+# Documentation sur l'App Web HiTech_Solutions
 
 1. [Contexte](https://github.com/CardinPatson/Car_Location/wiki)
    - [Description]()
