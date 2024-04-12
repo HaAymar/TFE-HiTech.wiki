@@ -16,3 +16,6 @@
    - [Qualité du code](https://github.com/CardinPatson/Car_Location/wiki/Implémentation#qualité-du-code)
    - [Bilan global](https://github.com/CardinPatson/Car_Location/wiki/Implémentation#bilan-global-de-la-réalisation)
    - [Bilans individuels](https://github.com/CardinPatson/Car_Location/wiki/Implémentation#bilan-des-implémentations-individuelles-dus)
+5. [Déploiement avec Microsoft Azure](https://github.com/CardinPatson/Car_Location/wiki/Déploiement-de-l'application)
+   - [Choix du serveur](https://github.com/CardinPatson/Car_Location/wiki/Déploiement-de-l'application#choix-du-serveur-dhébergement)
+   - [Technique de déploiement](https://github.com/CardinPatson/Car_Location/wiki/Déploiement-de-l'application#technique-de-déploiement)
