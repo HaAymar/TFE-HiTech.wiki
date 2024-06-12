@@ -21,6 +21,7 @@ Cet espace est dédié aux professeurs et leur permet d'effectuer diverses actio
 
 ## 	 Étudiant
 Un espace dédié aux étudiants sera mis à disposition pour consulter tous les cours suivis, l'horaire, le calendrier des interrogations, les liens vers les modules, la progression des cours, etc.
+
 •	Gestion de la progression : l’étudiant peut consulter les notes obtenues pour chaque test réalisé et visualiser également les tests qui n’ont pas encore été validés et à venir.
 
 •	Calendrier pour les tests : celui-ci va faciliter la consultation des tests à venir pour l’étudiant.
