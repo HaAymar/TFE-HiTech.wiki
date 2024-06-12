@@ -1,5 +1,6 @@
 ##	Administration
 L'espace administratif de l'application Web sera conçu pour faciliter la gestion efficace des activités de l'association. Voici les fonctionnalités clés :
+
 •	Gestion des formations et cours : permettra aux administrateurs de mettre à jour et d'adapter les programmes de formation en ajoutant ou retirant des cours selon leur disponibilité et leur pertinence, assurant ainsi que l'offre éducative reste actuelle et alignée avec les besoins du secteur.
 
 •	Gestion des membres : permettra aux administrateurs d'ajouter de nouveaux membres, qu'il s'agisse d'étudiants, de professeurs ou d'administrateurs.
