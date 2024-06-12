@@ -1,1 +1,3 @@
-HiTech-Solutions
+## HiTech-Solutions
+
+HiTech Solutions, également connue sous le nom de Hi Technology Solutions. Cette association sans but lucratif, établie le 20 février 2023 et basée à Bruxelles, s'engage activement dans la promotion de l'accès à l'éducation dans le domaine des technologies de l'information et de la communication (TIC). Située au 43 Rue des Glands, 1190 Forêt, HiTech Solutions offre deux services essentiels : le support informatique et des formations spécialisées pour les demandeurs d'emploi. Ces initiatives s'inscrivent dans l'objectif principal de l'association, qui est de réduire la fracture numérique
