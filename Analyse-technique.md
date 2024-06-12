@@ -13,11 +13,22 @@ Inconvénients :
 •	Configuration initiale : Contrairement à des Framework comme Angular qui offrent une solution complète, React nécessite souvent une configuration initiale plus poussée, notamment pour le routage, la gestion de l'état, et les tests.
 
 ## Backend
+![image](https://github.com/HaAymar/TFE-HiTech/assets/71372488/6845db07-db0b-4550-bf80-7538d9976a57)
+
 Nest.js est un Framework conçu pour développer des applications côté serveur avec Node.js. Il se distingue par son efficacité et sa capacité à supporter des applications évolutives. Bien qu'il existe d'autres technologies telles qu'Express et Fastify, Nest.js offre des avantages spécifiques
-Avantage de Nest.js :
+### Avantage de Nest.js :
 •	Structure modulaire : Nest.js propose une architecture organisée en modules, ce qui facilite l'intégration et la maintenance. Son écosystème riche en modules prêts à l'emploi permet également une mise en place rapide de nouvelles fonctionnalités.
 
-Avis personnel :
-J’ai opté pour Nest.js en raison de sa structure modulaire claire qui, selon moi, simplifiera grandement la tâche pour les développeurs ultérieurs chargés de la maintenance ou de l'évolution de l'application. Cette approche garantit que l'architecture du code est facile à comprendre et à naviguer.
+## Base de données
+![image](https://github.com/HaAymar/TFE-HiTech/assets/71372488/d93ba0c9-7b01-4126-81f8-1d3023e760f8)
+
+MySQL : c’est un système de gestion de base de données        relationnelles (SGBDR) open-source, qui se distingue par sa rapidité, sa fiabilité et son usage étendu qui utilise le langage SQL pour la gestion et la manipulation des données. Il existe d’autres technologies semblables comme (Maria DB, PostgreSQL …)
+### Avantage de MySQL :
+•	Offre des fonctionnalités de sécurité robustes, incluant le chiffrement des données et la protection contre les injections SQL
+Inconvénients :
+•	Scalabilité horizontale limitée : MySQL peut rencontrer des difficultés à s'étendre horizontalement (ajouter plus de serveurs pour gérer une charge accrue) par rapport à d'autres solutions
+
+•	Moins performant pour les transactions complexes : Pour les transactions nécessitant des écritures et des opérations complexes, MySQL peut être moins performant que certains de ses concurrents.
+
 
 
