@@ -10,6 +10,7 @@ L'espace administratif de l'application Web sera conçu pour faciliter la gestio
 
 ## Professeur
 Cet espace est dédié aux professeurs et leur permet d'effectuer diverses actions en relation avec les étudiants. Voici les fonctionnalités de l'espace professeur :
+
 •	Gestion des cours enseignés par le professeur : cette fonctionnalité permettra aux professeurs de consulter tous les cours qu'ils dispensent dans différentes formations.
 
 •	Gestion des tests (Interrogations et Examens) : permettra aux professeurs de créer et gérer une liste d'interrogations et d'examens finaux pour les étudiants.
