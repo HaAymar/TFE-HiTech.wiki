@@ -7,7 +7,7 @@ React.js est une bibliothèque JavaScript développée Facebook, conçue pour la
 •	Performance accrue : L'utilisation du Virtual DOM permet à React.js de minimiser les opérations coûteuses sur le DOM réel, ce qui se traduit par des performances améliorées et une meilleure expérience utilisateur.
 
 •	Composants réutilisables : React encourage le développement de composants qui peuvent être réutilisés dans différentes parties de l'application, ce qui améliore la maintenabilité et la cohérence du code.
-Inconvénients :
+### Inconvénients :
 •	Complexité de l'écosystème : L'écosystème de React est riche, mais cela signifie également qu'il y a beaucoup de choix à faire concernant les bibliothèques et les outils complémentaires, ce qui peut être déroutant pour les nouveaux développeurs.
 
 •	Configuration initiale : Contrairement à des Framework comme Angular qui offrent une solution complète, React nécessite souvent une configuration initiale plus poussée, notamment pour le routage, la gestion de l'état, et les tests.
