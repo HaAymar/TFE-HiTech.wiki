@@ -25,7 +25,7 @@ Nest.js est un Framework conçu pour développer des applications côté serveur
 MySQL : c’est un système de gestion de base de données        relationnelles (SGBDR) open-source, qui se distingue par sa rapidité, sa fiabilité et son usage étendu qui utilise le langage SQL pour la gestion et la manipulation des données. Il existe d’autres technologies semblables comme (Maria DB, PostgreSQL …)
 ### Avantage de MySQL :
 •	Offre des fonctionnalités de sécurité robustes, incluant le chiffrement des données et la protection contre les injections SQL
-Inconvénients :
+### Inconvénients :
 •	Scalabilité horizontale limitée : MySQL peut rencontrer des difficultés à s'étendre horizontalement (ajouter plus de serveurs pour gérer une charge accrue) par rapport à d'autres solutions
 
 •	Moins performant pour les transactions complexes : Pour les transactions nécessitant des écritures et des opérations complexes, MySQL peut être moins performant que certains de ses concurrents.
