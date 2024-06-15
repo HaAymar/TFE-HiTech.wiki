@@ -1,0 +1,4 @@
+- Frontend : React Js (Avec Typescript)
+- Backend : Nest.js 
+- Base de donnée : Mysql (Avec Workbench)
+- Hébérgement : Azure Microsoft
