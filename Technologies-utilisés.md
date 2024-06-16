@@ -1,8 +1,8 @@
 ## Technologies
-- Frontend : React Js (Avec Typescript)
-- Backend : Nest.js 
-- Base de donnée : Mysql (Avec Workbench)
-- Hébérgement : Azure Microsoft
+- **Frontend** : React Js (Avec Typescript)
+- **Backend** : Nest.js 
+- **Base de donnée** : Mysql (Avec Workbench)
+- **Hébérgement** : Azure Microsoft
  
 ## Structure Backend
 
